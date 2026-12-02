@@ -5,7 +5,7 @@
 
 *The final variable is yours to change.*
 
-<a href="https://swufefox.com"><img src="https://img.shields.io/badge/Site-swufefox.com-F78C6C?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Website"></a>
+<a href="https://blog.swufefox.com"><img src="https://img.shields.io/badge/Site-blog.swufefox.com-F78C6C?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Website"></a>
 
 </div>
 
