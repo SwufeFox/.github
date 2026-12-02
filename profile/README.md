@@ -20,3 +20,5 @@ We work on software development, quantitative research, and open-source projects
 Interested in joining or contributing?
 
 [magi0@swufefox.com](mailto:magi0@swufefox.com)
+
+[用强类型 Java 重讲 CS336 ，从 predict(context) 到一个能训练的 Transformer](https://learntransformer.swufefox.com/)
