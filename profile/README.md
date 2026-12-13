@@ -9,6 +9,8 @@
 
 </div>
 
+[![AlphaLab](https://raw.githubusercontent.com/SwufeFox/alpha-lab/main/pages/public/badge.svg)](https://alphalab.swufefox.com/)
+
 ---
 
 SwufeFox is a student-led open-source community at Southwestern University of Finance and Economics (SWUFE).
@@ -20,5 +22,3 @@ We work on software development, quantitative research, and open-source projects
 Interested in joining or contributing?
 
 [magi0@swufefox.com](mailto:magi0@swufefox.com)
-
-[用强类型 Java 重讲 CS336 ，从 predict(context) 到一个能训练的 Transformer](https://learntransformer.swufefox.com/)
