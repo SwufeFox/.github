@@ -9,6 +9,7 @@
 
 </div>
 
+[![Ak UI React](https://raw.githubusercontent.com/SwufeFox/ak-ui-react/master/public/badge.svg)](https://ak-ui-react.pages.dev/)
 [![AlphaLab](https://raw.githubusercontent.com/SwufeFox/alpha-lab/main/pages/public/badge.svg)](https://alphalab.swufefox.com/)
 <a href="https://github.com/SwufeFox/ScriptForge">
   <img src="https://raw.githubusercontent.com/SwufeFox/ScriptForge/main/public/scriptforge-badge.png" width="170" alt="ScriptForge">
